@@ -60,12 +60,14 @@ approvedSvIdentities:
         weight: 3_5000
       - beneficiary: "ZeroHash-ghost-1::1220f5cf298f609f538b46a2a0347d299028ddca7ea008aaed65e0ca862db974c5e2" # Zero Hash CIP-0060 # escrow party_id added to the GhostSV-validator-1
         svRightsOwnerName: Zero-Hash
+        ghost: true
         weight: 3_2500
       - beneficiary: "Ubyx-validator-1::12204cfc7847273bd046b70b5c5549627294a024fb2ab86f58755ee6aebeed9cc1c4" # Ubyx CIP-0071 # active party_id used to receive an earned weight for completed milestone(s)
         svRightsOwnerName: Ubyx
         weight: 3_4500
       - beneficiary: "Ubyx-ghost-1::1220f5cf298f609f538b46a2a0347d299028ddca7ea008aaed65e0ca862db974c5e2" # Ubyx CIP-0071 # escrow party_id added to the GhostSV-validator-1
         svRightsOwnerName: Ubyx
+        ghost: true
         weight: 1_5000
       - beneficiary: "hypernative-validator-1::122055c3d9a3ac09fbeb9fcb9da8ab1582ccf3844220adda46ef99ef946513b40f75" # Hypernative CIP-0076
         svRightsOwnerName: Hypernative
@@ -78,21 +80,25 @@ approvedSvIdentities:
         weight: 1_5000
       - beneficiary: "Chainlink-ghost-2::1220f5cf298f609f538b46a2a0347d299028ddca7ea008aaed65e0ca862db974c5e2" # Chainlink CIP-0065 # escrow party_id added to the GhostSV-validator-1
         svRightsOwnerName: Chainlink
+        ghost: true
         weight: 1_5000
       - beneficiary: "lz-vault::1220f9a30f41d8ac4c92275e6fa07c63119ea05311b905097b925910a5842099f607" # Layer Zero CIP-0065 # active party_id used to receive an earned weight for completed milestone(s)
         svRightsOwnerName: Layer-Zero
         weight: 1_5000
       - beneficiary: "LayerZero-ghost-1::1220f5cf298f609f538b46a2a0347d299028ddca7ea008aaed65e0ca862db974c5e2" # Layer Zero CIP-0065 # escrow party_id added to the GhostSV-validator-1
         svRightsOwnerName: Layer-Zero
+        ghost: true
         weight: 1_5000
       - beneficiary: "wormhole-validator-1::122085bf64156420a95663eb8b8cce516858de1d531d95850debe9ec8d15e3f6263e" # Wormhole CIP-0065 # active party_id used to receive an earned weight for completed milestone(s)
         svRightsOwnerName: Wormhole
         weight: 1_1000
       - beneficiary: "Wormhole-ghost-1::1220f5cf298f609f538b46a2a0347d299028ddca7ea008aaed65e0ca862db974c5e2" # Wormhole CIP-0065 # escrow party_id added to the GhostSV-validator-1
         svRightsOwnerName: Wormhole
+        ghost: true
         weight: 1_5000
       - beneficiary: "Taurus-ghost-1::1220f5cf298f609f538b46a2a0347d299028ddca7ea008aaed65e0ca862db974c5e2" # Taurus CIP-0077 # escrow party_id added to the GhostSV-validator-1
         svRightsOwnerName: Taurus
+        ghost: true
         weight: 2_0000
       - beneficiary: "fb-linkprd-1::1220f36cae436fcf2c40f31656cdc0ffe8b3db5047b6f2da1f87435393efa2bcd263" # Fireblocks CIP-0072
         svRightsOwnerName: Fireblocks
@@ -111,18 +117,23 @@ approvedSvIdentities:
         weight: 4_0000
       - beneficiary: "Zenith-ghost-1::1220f5cf298f609f538b46a2a0347d299028ddca7ea008aaed65e0ca862db974c5e2" # Zenith CIP-0091 # escrow party_id added to the GhostSV-validator-1
         svRightsOwnerName: Zenith
+        ghost: true
         weight: 6_0000
       - beneficiary: "USDT0-ghost-1::1220f5cf298f609f538b46a2a0347d299028ddca7ea008aaed65e0ca862db974c5e2" # USDT0 CIP-0090 # escrow party_id added to the GhostSV-validator-1
         svRightsOwnerName: USDT0
+        ghost: true
         weight: 10_0000
       - beneficiary: "DTCC-ghost-1::1220f5cf298f609f538b46a2a0347d299028ddca7ea008aaed65e0ca862db974c5e2" # DTCC CIP-0083 # escrow party_id added to the GhostSV-validator-1
         svRightsOwnerName: DTCC
+        ghost: true
         weight: 10_0000
       - beneficiary: "Mesh-ghost-1::1220f5cf298f609f538b46a2a0347d299028ddca7ea008aaed65e0ca862db974c5e2" # Mesh CIP-0095 # escrow party_id added to the GhostSV-validator-1
         svRightsOwnerName: Mesh
+        ghost: true
         weight: 10_0000
       - beneficiary: "Nasdaq-ghost-1::1220f5cf298f609f538b46a2a0347d299028ddca7ea008aaed65e0ca862db974c5e2" # Nasdaq CIP-0097 # escrow party_id added to the GhostSV-validator-1
         svRightsOwnerName: Nasdaq
+        ghost: true
         weight: 10_0000
       - beneficiary: "sgas_sv_lock::12205b32d75cf9802fee19392299bf816c4bc6ccf979721a35b751692af0ad6fa1a5" # Societe Generale CIP-0115 # active party_id used to receive an earned weight for completed milestone(s) # acts as a staking address
         svRightsOwnerName: Societe-Generale
@@ -132,6 +143,7 @@ approvedSvIdentities:
         weight: 0_5800 # 29% of the full Societe Generale SV weight
       - beneficiary: "SocieteGenerale-ghost-1::1220f5cf298f609f538b46a2a0347d299028ddca7ea008aaed65e0ca862db974c5e2" # Societe Generale CIP-0115 # escrow party_id added to the GhostSV-validator-1
         svRightsOwnerName: Societe-Generale
+        ghost: true
         weight: 6_0000
       - beneficiary: "Elliptic-validator-1::12205ddf609265d68ee694480f86331de14766bdac30800d04e491b93aca1a81d629" # Elliptic CIP-0044
         svRightsOwnerName: Elliptic
@@ -147,18 +159,21 @@ approvedSvIdentities:
         weight: 1_0000
       - beneficiary: "FranklinTempleton-ghost-1::1220f5cf298f609f538b46a2a0347d299028ddca7ea008aaed65e0ca862db974c5e2" # Franklin Templeton CIP-0118 # escrow party_id added to the GhostSV-validator-1
         svRightsOwnerName: Franklin-Templeton
+        ghost: true
         weight: 4_0000
       - beneficiary: "Quantstamp-validator-1::1220acba2f1ab44b954a6de966678d7cc069e66a3986e4b5f4af29a6445c208f8fb1" # Quantstamp CIP-0057
         svRightsOwnerName: Quantstamp
         weight: 1_0000
       - beneficiary: "TreasurySpring-ghost-1::1220f5cf298f609f538b46a2a0347d299028ddca7ea008aaed65e0ca862db974c5e2" # Treasury Spring CIP-0122 # escrow party_id added to the GhostSV-validator-1
         svRightsOwnerName: TreasurySpring
+        ghost: true
         weight: 4_0000
       - beneficiary: "Taurus-Wallet-1::122018406e4cb9114d63d33f04d6292acc029e2aa739e189c9fc35efb724ead0b57c" # Taurus CIP-0077 # active party_id used to receive an earned weight for completed milestone(s)
         svRightsOwnerName: Taurus
         weight: 1_8000
       - beneficiary: "Paxos-ghost-1::1220f5cf298f609f538b46a2a0347d299028ddca7ea008aaed65e0ca862db974c5e2" # Paxos CIP-0125 # escrow party_id added to the GhostSV-validator-1
         svRightsOwnerName: Paxos
+        ghost: true
         weight: 8_0000
   - name: Digital-Asset-1
     svRightsOwnerName: Digital-Asset
@@ -196,6 +211,7 @@ approvedSvIdentities:
         weight: 1_0000
       - beneficiary: "HexTrust-ghost-1::12202639480c7e95ab18e696d83cdaa87cb5b92b935698ae4e69fb9cbfa2808d47ff" # HexTrust CIP-0087 # escrow party_id added to the MPCH-GHOSTvalidator-1
         svRightsOwnerName: Hex-Trust
+        ghost: true
         weight: 2_0000
       - beneficiary: "HexTrust-SVrewards-1::12209d133c58ab06046413890cf9e82473d72a821fa49f3acd4b15fb7bae3c39aba5" # HexTrust CIP-0087
         svRightsOwnerName: Hex-Trust
@@ -205,21 +221,26 @@ approvedSvIdentities:
         weight: 1_0000
       - beneficiary: "Tharimmune-ghost-1::12202639480c7e95ab18e696d83cdaa87cb5b92b935698ae4e69fb9cbfa2808d47ff" # Tharimmune, Inc. (Canton Strategic Holdings) CIP-0102, CIP-0114 # escrow party_id added to the MPCH-GHOSTvalidator-1
         svRightsOwnerName: Canton-Strategic-Holdings
+        ghost: true
         weight: 7_1250
       - beneficiary: "CantonStrategicHoldings-SVrewards-1::12202e772b031912f34492b914d683b07edc6bbb656df6f9b75eda8c336e8ef5de5d" # Tharimmune/CSH, .5 split https://lists.sync.global/g/tokenomics-announce/message/323 https://github.com/canton-foundation/cips/blob/main/cip-0102/cip-0102.md
         svRightsOwnerName: Canton-Strategic-Holdings
         weight: 7_8750
       - beneficiary: "Visa-Escrow-1::12202639480c7e95ab18e696d83cdaa87cb5b92b935698ae4e69fb9cbfa2808d47ff" # Visa CIP-0109 # escrow party_id added to the MPCH-GHOSTvalidator-1
         svRightsOwnerName: Visa
+        ghost: true
         weight: 10_0000
       - beneficiary: "Marex-ghost-1::12202639480c7e95ab18e696d83cdaa87cb5b92b935698ae4e69fb9cbfa2808d47ff" # Blockdaemon/Marex CIP-0126 # escrow party_id added to the MPCH-GHOSTvalidator-1
         svRightsOwnerName: Marex
+        ghost: true
         weight: 10_0000
       - beneficiary: "LSEG-ghost-1::12202639480c7e95ab18e696d83cdaa87cb5b92b935698ae4e69fb9cbfa2808d47ff" # London Stock Exchange Group (LSEG) CIP-0124 # escrow party_id added to the MPCH-GHOSTvalidator-1
         svRightsOwnerName: LSEG
+        ghost: true
         weight: 10_0000
       - beneficiary: "a16z-ghost-1::12202639480c7e95ab18e696d83cdaa87cb5b92b935698ae4e69fb9cbfa2808d47ff" # a16z CIP-0123 # escrow party_id added to the MPCH-GHOSTvalidator-1
         svRightsOwnerName: a16z
+        ghost: true
         weight: 10_0000
   - name: Orb-1-LP-1
     svRightsOwnerName: Orb-1-LP
@@ -269,22 +290,27 @@ approvedSvIdentities:
     extraBeneficiaries:
       - beneficiary: "bsv-ghost-1::12207f131d493f0fa74e2ae3b2f69b469ebdf2928b84176397b8c983f3f6f6b6f951" # Bosphorus SV (BSV)  CIP-0093 # escrow party_id hosted on 5nghost-mainnet-1
         svRightsOwnerName: Bosphorus-SV
+        ghost: true
         weight: 6_0000
       - beneficiary: "qcp-ghost-1::12207f131d493f0fa74e2ae3b2f69b469ebdf2928b84176397b8c983f3f6f6b6f951" # QCP Group (QCP)  CIP-0106 # escrow party_id hosted on 5nghost-mainnet-1
         svRightsOwnerName: QCP-Group
+        ghost: true
         weight: 4_0000
       - beneficiary: "qcp-vault-001::1220f7ecd95d1f40ba91a3a8106348d280ad1250437fce34cafd4368246fae39c806" # QCP Group (QCP)  CIP-0106
         svRightsOwnerName: QCP-Group
         weight: 1_0000
       - beneficiary: "chainsafe-ghost-1::12207f131d493f0fa74e2ae3b2f69b469ebdf2928b84176397b8c983f3f6f6b6f951" # ChainSafe  CIP-0086 # escrow party_id hosted on 5nghost-mainnet-1
         svRightsOwnerName: ChainSafe
+        ghost: true
         weight: 2_0000
       - beneficiary: "further-ghost-1::12207f131d493f0fa74e2ae3b2f69b469ebdf2928b84176397b8c983f3f6f6b6f951" # Further Asset Management (Further)  CIP-0113 # escrow party_id hosted on 5nghost-mainnet-1
         svRightsOwnerName: Further-Asset-Management
+        ghost: true
         weight: 8_0000
       - beneficiary: "chainsafe-sv-0::122043f0b94e28125e4c65aa7e0f0ded912472731695f01cc83aa41ad3f03965a19b" # ChainSafe  CIP-0086 # active party_id used to receive an earned weight for completed milestone(s)
         svRightsOwnerName: ChainSafe
         weight: 1_9500
       - beneficiary: "apollo-ghost-1::12207f131d493f0fa74e2ae3b2f69b469ebdf2928b84176397b8c983f3f6f6b6f951" # Apollo Global Management (Apollo)  CIP-0110 # escrow party_id hosted on 5nghost-mainnet-1
         svRightsOwnerName: Apollo-Global-Management
+        ghost: true
         weight: 7_0000
