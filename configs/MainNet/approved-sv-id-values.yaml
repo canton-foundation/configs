@@ -17,7 +17,7 @@ approvedSvIdentities:
         svRightsOwnerName: Copper
         weight: 1_0000
       - beneficiary: "copper-mainnet-validator::122038dd7fcbdd68bde47034abfd582cbe38854d94dec10c18a7589706914e2b6e61" # Copper Clearloop CIP-0039
-        svRightsOwnerName: Copper-Clearloop
+        svRightsOwnerName: Copper
         weight: 1_0000
       - beneficiary: "ObsidianSystems-validator-1::1220f8a24f975dc3d070e3111279bc2bf2d713a77c5570cbdd2064acb6a4d8d6feea" # Obsidian Systems CIP-0037
         svRightsOwnerName: Obsidian-Systems
