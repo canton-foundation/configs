@@ -149,9 +149,12 @@ approvedSvIdentities:
         svRightsOwnerName: Hex-Trust
         ghost: true
         weight: 3_0000
-      - beneficiary: "Blockdaemon-SVrewards-1::1220afe506f24de2ee379a2b818a9535d4570586fa625480672ffbbc5d5ae3a8108d" # Blockdaemon CIP-0094
+      - beneficiary: "svrewards_account1::122048c144c28dda311aaa72bb9ebd370642b55618536b565cb7dea185e868343950" # Blockdaemon CIP-0094 - locking wallet
         svRightsOwnerName: Blockdaemon
-        weight: 1_0000
+        weight: 7000
+      - beneficiary: "svrewards_account3::12206a0207e0ab2d14f7af7875a3a5d5edb33012482e96798c44be2c25353712183b" # Blockdaemon CIP-0094 - wallet
+        svRightsOwnerName: Blockdaemon
+        weight: 3000
       - beneficiary: "Tharimmune-ghost-1::1220804f8856b9ec277d69059ce8ea31063dbec116b0c398c2ff3d191b0f227ef04b" # Tharimmune, Inc. (Canton Strategic Holdings) CIP-0102, CIP-0114 # escrow party_id added to the MPCH-GHOSTvalidator-1
         svRightsOwnerName: Canton-Strategic-Holdings
         ghost: true
