@@ -141,10 +141,16 @@ approvedSvIdentities:
       - beneficiary: "sgas_sv_unlock::122088936884c44479a7fb83ed59f4f1363f124ae8e82e9681c78e4c5b2d8ac175d8" # Societe Generale CIP-0115 # active party_id used to receive an earned weight for completed milestone(s) # acts as a party for the remaining weight
         svRightsOwnerName: Societe-Generale
         weight: 0_5800 # 29% of the full Societe Generale SV weight
+      - beneficiary: "bd::1220a49ddba45f2bb9b8ec0050c8174f4a5b5a976ab3adecb6c92f8f49a282195f91" # SG Forge CIP-0115 # acts as a staking address
+        svRightsOwnerName: Societe-Generale
+        weight: 0_7100 # 71% of the full SG Forge SV weight
+      - beneficiary: "bd::12204a97f13a4f1a6c64956133aa724b4c1236b8288454c8749d688e4b9d7cda0ae6" # SG Forge CIP-0115 # acts as a party for the remaining weight
+        svRightsOwnerName: Societe-Generale
+        weight: 0_2900 # 29% of the full SG Forge SV weight
       - beneficiary: "SocieteGenerale-ghost-1::1220f5cf298f609f538b46a2a0347d299028ddca7ea008aaed65e0ca862db974c5e2" # Societe Generale CIP-0115 # escrow party_id added to the GhostSV-validator-1
         svRightsOwnerName: Societe-Generale
         ghost: true
-        weight: 6_0000
+        weight: 5_0000
       - beneficiary: "Elliptic-validator-1::12205ddf609265d68ee694480f86331de14766bdac30800d04e491b93aca1a81d629" # Elliptic CIP-0044
         svRightsOwnerName: Elliptic
         weight: 0_5000
