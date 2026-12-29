@@ -208,7 +208,7 @@ approvedSvIdentities:
   - name: MPC-Holding-Inc
     svRightsOwnerName: MPC-Holding-Inc
     publicKey: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEPuCFe1z5+ZzVb9y78ewt9yYm7KjGlCk36nF5ZrkkoO+lZvAXmr0IEWEgtBHxienC2IIDGT49aQM6M8ukvbxYLA==
-    rewardWeightBps: 75_0000
+    rewardWeightBps: 66_0000
     extraBeneficiaries:
       - beneficiary: "auth0_007c66f47b4f7dbebab8f2af6967::12204783725aa3adcd787311531134baed8b9b28ccf76b100c62b8d4995842aabd6b" # MPCH - wallet
         svRightsOwnerName: MPC-Holding-Inc
@@ -223,6 +223,12 @@ approvedSvIdentities:
         svRightsOwnerName: Hex-Trust
         ghost: true
         weight: 2_0000
+      - beneficiary: "HexTrust-SVrewards-1::12209d133c58ab06046413890cf9e82473d72a821fa49f3acd4b15fb7bae3c39aba5" # HexTrust CIP-0087
+        svRightsOwnerName: Hex-Trust
+        weight: 8000
+      - beneficiary: "auth0_007c69aabe2d14ed21f7ab6bf93b::122058647c52460fb30fadca42a66f992909c633577ab80a5b71bb9600cbca39c0f9" # HexTrust CIP-0087, 20% of HexTrust SV rewards
+        svRightsOwnerName: Hex-Trust
+        weight: 2000
       - beneficiary: "bd::1220a8bea36c4fd2fa881ec5bd68494ff5a9360beeb999da8ae7b419ba1614900fa6" # Blockdaemon CIP-0094 - locking wallet
         svRightsOwnerName: Blockdaemon
         weight: 7000
