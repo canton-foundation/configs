@@ -119,10 +119,13 @@ approvedSvIdentities:
         svRightsOwnerName: USDT0
         ghost: true
         weight: 10_0000
+      - beneficiary: "DTCC-Validator-3::1220baf129dcbc63cb07b3ecb71f5abf92a04a23e0b521ff27f1dbedbbad94071d2d" # DTCC CIP-0083 # active party_id used to receive an earned weight for completed milestone(s)
+        svRightsOwnerName: DTCC
+        weight: 5_0000
       - beneficiary: "DTCC-ghost-1::1220f5cf298f609f538b46a2a0347d299028ddca7ea008aaed65e0ca862db974c5e2" # DTCC CIP-0083 # escrow party_id added to the GhostSV-validator-1
         svRightsOwnerName: DTCC
         ghost: true
-        weight: 10_0000
+        weight: 5_0000
       - beneficiary: "Mesh-ghost-1::1220f5cf298f609f538b46a2a0347d299028ddca7ea008aaed65e0ca862db974c5e2" # Mesh CIP-0095 # escrow party_id added to the GhostSV-validator-1
         svRightsOwnerName: Mesh
         ghost: true
