@@ -2,7 +2,7 @@ approvedSvIdentities:
   - name: Global-Synchronizer-Foundation
     svRightsOwnerName: Global-Synchronizer-Foundation
     publicKey: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEmWLDU/xZzCtl6prd15Dyi+2/zMtSbHpQh8wJ/R3J9YKDVNpkJVo+qBkmYYSdlAifLz1aymUKqZlWDBvtQCJIaA==
-    rewardWeightBps: 186_4550
+    rewardWeightBps: 184_4550
     extraBeneficiaries:
       - beneficiary: "GSF-SVRewards-1::12201725270d497ab23ceffd0d2acce46cc9da44586fd494786ef53cc58b6e4abd79"
         svRightsOwnerName: Global-Synchronizer-Foundation
@@ -96,10 +96,6 @@ approvedSvIdentities:
         svRightsOwnerName: Wormhole
         ghost: true
         weight: 1_5000
-      - beneficiary: "Taurus-ghost-1::1220f5cf298f609f538b46a2a0347d299028ddca7ea008aaed65e0ca862db974c5e2" # Taurus CIP-0077 # escrow party_id added to the GhostSV-validator-1
-        svRightsOwnerName: Taurus
-        ghost: true
-        weight: 2_0000
       - beneficiary: "fb-linkprd-1::1220f36cae436fcf2c40f31656cdc0ffe8b3db5047b6f2da1f87435393efa2bcd263" # Fireblocks CIP-0072
         svRightsOwnerName: Fireblocks
         weight: 2_5800
