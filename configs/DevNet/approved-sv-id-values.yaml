@@ -146,7 +146,7 @@ approvedSvIdentities:
   - name: MPC-Holding-Inc
     svRightsOwnerName: MPC-Holding-Inc
     publicKey: MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEgWriOYpZeYXC09cPOKm/s1MzZSrJvKZc3Mz4RqYLsA7j/umQfLFKqWWu1TT77JrrGTTp57aXUTcrGg0DvyRq/Q==
-    rewardWeightBps: 75_0000
+    rewardWeightBps: 65_0000
     extraBeneficiaries:
       - beneficiary: "HexTrust-ghost-1::1220a816c3b1810840b0f40f74f3728e4f0d15fc4d15a472aab8bcdad796616e831c" # HexTrust CIP-0087 # escrow party_id added to the MPCH-GHOSTvalidator-1
         svRightsOwnerName: Hex-Trust
